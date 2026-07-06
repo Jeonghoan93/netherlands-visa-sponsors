@@ -1,0 +1,40 @@
+# Data-integrity guard for the recognised-sponsor mirror.
+#
+# This does NOT fetch or refresh the register — the data refresh (companies
+# joining or leaving the IND register) is produced upstream by WellLanded's
+# pipeline and pushed here on a weekly schedule. This workflow only validates
+# that whatever is committed stays internally consistent and keeps its honesty
+# caveat, so a broken or dishonest publish (from any source) is caught in CI.
+#
+# It is fully self-contained: standard-library Python, no network, no secrets.
+# Run it locally with:  python3 scripts/validate.py
+name: Validate data
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - sponsors.csv
+      - sponsors.json
+      - README.md
+      - scripts/validate.py
+      - .github/workflows/validate-data.yml
+  pull_request:
+    paths:
+      - sponsors.csv
+      - sponsors.json
+      - README.md
+      - scripts/validate.py
+  # Allow a manual run from the Actions tab at any time.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate published files are consistent and honest
+        run: python3 scripts/validate.py

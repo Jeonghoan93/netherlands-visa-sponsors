@@ -1,8 +1,8 @@
 # Netherlands Recognised Visa Sponsors — full IND register, searchable
 
-Every employer in the Netherlands licensed to sponsor highly skilled migrant (kennismigrant) visas — all 12,793 of them, as plain CSV/JSON you can grep, filter and build on.
+Every employer in the Netherlands licensed to sponsor highly skilled migrant (kennismigrant) visas — all 12,883 of them, as plain CSV/JSON you can grep, filter and build on.
 
-**Source: [IND public register](https://ind.nl/en/public-register-recognised-sponsors/public-register-work), as of 2026-05-08** — this is the official list, mirrored with attribution; it refreshes when the IND publishes updates.
+**Source: [IND public register](https://ind.nl/en/public-register-recognised-sponsors/public-register-work), as of 2026-07-01** — this is the official list, mirrored with attribution; it refreshes when the IND publishes updates.
 
 **Prefer to search?** The same register is searchable by company name at [well-landed.com/visa-sponsorship/netherlands](https://well-landed.com/visa-sponsorship/netherlands?utm_source=github&utm_campaign=nl-sponsors).
 
@@ -12,14 +12,14 @@ Every employer in the Netherlands licensed to sponsor highly skilled migrant (ke
 
 | File | What it is |
 | --- | --- |
-| [`sponsors.csv`](sponsors.csv) | The full register — `name,kvk`, 12,793 rows |
+| [`sponsors.csv`](sponsors.csv) | The full register — `name,kvk`, 12,883 rows |
 | [`sponsors.json`](sponsors.json) | The same register as JSON, with the as-of date and source |
 
 `kvk` is the employer's KvK (Kamer van Koophandel — Dutch Chamber of Commerce) number, the stable identifier: company names get restyled, KvK numbers do not.
 
 ## Well-known employers on the register (sample)
 
-A hand-picked sample of well-known employers on the register — shown with their registered names and KvK (Chamber of Commerce) numbers, exactly as the register lists them. The full 12,793 are in [`sponsors.csv`](sponsors.csv) / [`sponsors.json`](sponsors.json), or [searchable by name](https://well-landed.com/visa-sponsorship/netherlands?utm_source=github&utm_campaign=nl-sponsors).
+A hand-picked sample of well-known employers on the register — shown with their registered names and KvK (Chamber of Commerce) numbers, exactly as the register lists them. The full 12,883 are in [`sponsors.csv`](sponsors.csv) / [`sponsors.json`](sponsors.json), or [searchable by name](https://well-landed.com/visa-sponsorship/netherlands?utm_source=github&utm_campaign=nl-sponsors).
 
 | Company (registered name) | KvK number |
 | --- | --- |
